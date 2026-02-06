@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кинопоиск</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+</head>
+<body>
+    <header class="container">
+        <div class="header_content">
+            <h3>Project for school by Daniyar</h3>
+            <form class="header_form">
+                <input type="text" class="header_search" placeholder="Поиск">
+            </form>
+        </div>
+    </header>
+    <div class="container">
+        <div class="movies"></div>
+        <div class="loading" id="loading">
+            <div class="loader"></div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal">
+        <div class="modal_content">
+            <span class="modal_close">&times;</span>
+            <div class="modal_body"></div>
+        </div>
+    </div>
+</body>
+</html>
